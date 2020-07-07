@@ -1,0 +1,3 @@
+The USA Constitution includes a set of amendments that are historically called the "Bill of Rights". However, they are not some much about what citizens have a "right" to do as a list of things that the government has no right to do. The word "bill" in this context is a synonym for "list". Confusing matters more, some groups have started to use the word "right" to refer to a service entitlement - e.g. a right to affordable healthcare. In an attempt to reduce semantic confusion, we divide this as follows:
+- [[Bill/List of Constraints]] - a list of activities that the government *shall not* do.
+- [[Bill/List of Entitlements]] - a list of services that the government *should* provide.
