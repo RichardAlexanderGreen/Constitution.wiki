@@ -8,4 +8,4 @@ Responsibility for a service or infrastructure is delegated to the lowest level 
 * [[Region]]: 5-10 million households ==> 10-20 million residents. Infrastructure includes regional transport: highways, canals, a regional airport. This is a large enough population to support a regional university that provides world-class professional training. 
 
 ***
-Note: The ratio **X%** is a parameter for estimating the number of students at each age level. The numbers given above assume a **minimum** ratio of 1% of the total population of residents. Local ratios may vary and so these are "rules of thumb".
+Note: The ratio **X%** is a parameter for estimating the number of students at each age level. The numbers given above assume a **minimum** ratio of 1% of the total population of residents. Local ratios may vary and so these are "rules of thumb". By the time this Constitution is implemented, life expectancy will have increased and the propensity to have children will have decreased - so X% on the order of 1% seems a good-enough estimator.
