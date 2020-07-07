@@ -5,4 +5,4 @@ A fundamental assumption is that governments exist to provide services that requ
 * green spaces
 * transport pathways (vehicle paths, pedestrian paths, canals, air traffic control)
 
-A government may provide such service directly (via [[civil service]]) or indirectly (by [[out-sourcing]]). In either case, the government must fund these services appropriately.
+A government may provide such service directly (via [[civil service]]) or indirectly (by [[out-sourcing]]). In either case, the government must fund these services appropriately. (See: [[Fee For Service]])
