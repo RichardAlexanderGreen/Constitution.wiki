@@ -1,4 +1,4 @@
-Responsibility for a service or infrastructure is delegated to the lowest level that would have sufficient population to require and/or support the service. Proposed **levels** (of jurisdiction and responsibility) are as follows:
+Responsibility for a service or infrastructure is delegated to the lowest level (tier) that would have sufficient population to require and/or support the service. Proposed **levels** (of jurisdiction and responsibility) are as follows:
 
 * [[Neighborhood]]: 50-100 household ==> 100-200 residents ... 1% is only 1 or 2 children in each age cohort ... not enough to support any child services. Local infrastructure concerns would include sidewalk maintenance, a playground, and perhaps parking infrastructure. Services might include a neighborhood security patrol.
 * [[Precinct]] / [[Village]]: 500-1,000 households ==> 1000-2000 residents ... 1% is 10 or 20 students in each age cohort ... which is barely enough to support a pre-school and an elementary school (K-5). 10% is 100-200 residents ... which is enough to support a senior care center.
