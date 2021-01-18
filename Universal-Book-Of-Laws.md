@@ -1,0 +1,1 @@
+One of them problems with a federated system where each jurisdiction may define its own set of laws is that an action that is legal in one place may be illegal on the other side of the road. This creates an environment where laws seem arbitrary and enforcement capricious.
